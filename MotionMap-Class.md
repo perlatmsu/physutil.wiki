@@ -1,5 +1,3 @@
-# MotionMap Class
-
 In this section we describe the MotionMap class which assists students in constructing motion maps using either arrows (measuring a quantity) or “breadcrumbs” (with timestamps).
 
 Setting Up the Motion Map
