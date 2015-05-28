@@ -5,12 +5,12 @@ Python 2.7+
 VPython 5.1+
 
 ## Documentation
-* PhysGraph
-* MotionMap
-* MotionMapN
-* PhysAxis
-* PhysTimer
-* csvFunctions
+* [PhysGraph](https://github.com/perlatmsu/python-physutil/wiki/PhysGraph-Class)
+* [MotionMap](https://github.com/perlatmsu/python-physutil/wiki/MotionMap-Class)
+* [MotionMapN](https://github.com/perlatmsu/python-physutil/wiki/MotionMapN-Class)
+* [PhysAxis](https://github.com/perlatmsu/python-physutil/wiki/PhysAxis-Class)
+* [PhysTimer](https://github.com/perlatmsu/python-physutil/wiki/PhysTimer-Class)
+* [csvFunctions](https://github.com/perlatmsu/python-physutil/wiki/csvFunctions-Class)
 
 ## License
 PhysUtil is licensed under the GNU GPL license.
