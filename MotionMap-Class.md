@@ -24,7 +24,7 @@ Importing from physutil makes all the Physics utility tools including the Motion
 
 This example sets up a motion map set to track the “cart” object. The timing data is set up for when the cart is eventually put into motion. The variable ''tf'' represents the expected tFinal or the time when the motion is set to stop, and it is necessary in the motion map instantiation in order to space marker placement over time. The variable ''5'' designates the number of markers to be placed during the duration of the object’s motion. The variable ''markerScale'' designates the size of the markers to be placed (the default is ''markerScale=1''). If code were then added to this program that put the object in motion via a while loop and the program was run, the graphic display window display something similar to this at the end of the object’s motion:
 
-![https://python-physutil.googlecode.com/svn/wiki/images/motionmap.png](https://python-physutil.googlecode.com/svn/wiki/images/motionmap.png)
+![MotionMap Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/motionmap.png)
 
 This motion map image shows that the green “cart” object has moved from left to right and dropped 5 red arrow markers throughout the duration of the motion. Notice that by default the motion map used red arrow markers labeled in numerical order. This next example shows how to set up a more complex motion map and how to change these defaults:
 
@@ -35,7 +35,7 @@ motionMap = MotionMap(cart, tf, 5, markerType=”breadcrumbs”, markerColor=col
 
 In this example a motion map is created that tracks the motion of the “cart” object by dropping 5 blue “breadcrumbs.” The variable ''markerType'' designates the type of markers to be dropped on the motion map. The two marker types are ''“arrow”'' which are the default type, and ''“breadcrumbs”'' which are basically points. The variable ''markerColor'' sets the color of the markers being dropped. The variable ''labelMarkerOrder'' toggles on and off the numerical labeling of the order of the markers. The default value of ''labelMarkerOrder'' is ''True'' which turns the labels on, so in this example they are turned off. The variable ''dropTime'' determines whether a timestamp is placed along with the markers (this parameter is set to ''False'' by default). The variable ''timeOffset'' is only active if ''dropTime'' is set to ''True'' and it determines a vector by which to offset the timestamp label from the marker. If an object were set in motion within the motion map set up in this example then the graphic display window would look similar to the following:
 
-![https://python-physutil.googlecode.com/svn/wiki/images/breadcrumbs.png](https://python-physutil.googlecode.com/svn/wiki/images/breadcrumbs.png)
+![Breadcrumbs Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/breadcrumbs.png)
 
 ### Updating MotionMap in a Loop
 
