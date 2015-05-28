@@ -24,7 +24,7 @@ Importing from physutil makes all the Physics utility tools including the Motion
 
 This example sets up a motion map set to track the “cart” object. The timing data is set up for when the cart is eventually put into motion. The variable ''deltat'' represents the time between steps. The variable ''5'' designates the number of steps between markers. The variable ''markerScale'' designates the size of the markers to be placed (the default is ''markerScale=1''). If code were then added to this program that put the object in motion via a while loop and the program was run, the graphic display window display something similar to this at the end of the object’s motion:
 
-![https://python-physutil.googlecode.com/svn/wiki/images/motionmap.png](https://python-physutil.googlecode.com/svn/wiki/images/motionmap.png)
+![MotionMap Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/motionmap.png)
 
 This motion map image shows that the green “cart” object has moved from left to right and dropped 5 red arrow markers throughout the duration of the motion. Notice that by default the motion map used red arrow markers labeled in numerical order.
 
