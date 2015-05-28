@@ -44,7 +44,7 @@ Then, specify which values you want PhysGraph to plot in the while loop.  In thi
 graphExample.plot(t, cart.pos.x, 2)
 ```
 
-![https://python-physutil.googlecode.com/svn/wiki/images/graph2.png](https://python-physutil.googlecode.com/svn/wiki/images/graph2.png)
+![Graphing Window 2](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/graph2.png)
 
 By default, colors for each plot are chosen in this order: starting with red, green, blue, yellow, orange, cyan, magenta, and finally white.
 
