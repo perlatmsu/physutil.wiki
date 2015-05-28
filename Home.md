@@ -4,6 +4,14 @@
 Python 2.7+
 VPython 5.1+
 
+## Documentation
+* PhysGraph
+* MotionMap
+* MotionMapN
+* PhysAxis
+* PhysTimer
+* csvFunctions
+
 ## License
 PhysUtil is licensed under the GNU GPL license.
 
