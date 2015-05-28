@@ -1,9 +1,8 @@
-# Introduction
-
 PhysUtil has built in functions for easily reading and writing csv (comma-separated-value) files.  Unlike the cvs library included with python, these functions have a simplified syntax that is independent of python version ( i.e. they work for both python 2.x and 3.x).
 
 
-# Details
+### Reading from and Writing to CSV
+
 **readcsv()**
 
 [Col1, ...] = readcsv(filename, cols=1, IgnoreHeader=False, startrow = 0, NumericData=True)
