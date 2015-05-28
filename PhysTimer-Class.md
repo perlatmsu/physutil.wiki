@@ -15,7 +15,7 @@ Importing from physutil makes all the Physics utility tools including the PhysTi
 
 In this example, the timer will be displayed at x-coordinate “2” and y-coordinate “5.”  By default, the timer is displayed in HH:MM:SS:DD format -- hours, minutes, seconds, and 1/100 of a second format. This format is communicated to the computer when you type ''useScientific=False''.  The timer will appear in a similar fashion to the screenshot below.
 
-![https://python-physutil.googlecode.com/svn/wiki/images/timer.png](https://python-physutil.googlecode.com/svn/wiki/images/timer.png)
+![Timer Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/timer.png)
 
 Since only the first two variables are expected it isn’t necessary to type ''useScientific=False'' when trying to display the timer in HH:MM:SS:DD format.  The line of code:
 
@@ -51,4 +51,4 @@ In the simulation window you will see a timer displayed at x-position 2 and y-po
 
 
 
-![https://python-physutil.googlecode.com/svn/wiki/images/scitimer.png](https://python-physutil.googlecode.com/svn/wiki/images/scitimer.png)
+![Scientific Timer Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/scitimer.png)
