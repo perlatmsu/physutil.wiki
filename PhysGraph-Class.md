@@ -64,7 +64,7 @@ Use this parameter to add a title to the y-axis.<br>
 <b>backgroundColor = XXX</b><br>
 Use this parameter to change the background color of the plots.  The default color is white.  You can either specify some standard colors using the color.white, color.red, etc. key-words or by specifying an RGB tupple [0-1,0-1,0-1].<br>
 <br>
-<b>graphColors=<a href='.md'>.md</a></b><br>
+<b>graphColors=</b><br>
 Use this parameter to specify the color order of the plots being displayed.  The list may include color key-words (color.red, etc.) or RGB tupples [0-1,0-1,0-1].<br>
 <br>
 <b>radius= ###</b><br>
