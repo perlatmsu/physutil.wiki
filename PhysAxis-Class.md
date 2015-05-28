@@ -15,7 +15,7 @@ Importing from physutil makes all the Physics utility tools including the PhysAx
 
 In this example an axis is created that is oriented based on the “track” object and has “10” labels on it. The following image shows what this should look like in the graphic display window:
 
-![https://python-physutil.googlecode.com/svn/wiki/images/x-axis.png](https://python-physutil.googlecode.com/svn/wiki/images/x-axis.png)
+![X-Axis Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/x-axis.png)
 
 PhysAxis has many more parameters than just the object that it is based on and the number of labels that it has. Here is a more complex example:
 
@@ -25,7 +25,7 @@ axis2 = PhysAxis(track, 10, axisType="arbitrary", labels=(1,2,3,"four",5,6,7,8,9
 
 which creates the following in the graphic display window:
 
-![https://python-physutil.googlecode.com/svn/wiki/images/axis-45.png](https://python-physutil.googlecode.com/svn/wiki/images/axis-45.png)
+![45 Degree Axis Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/axis-45.png)
 
 In this example an “arbitrary” axis with 10 labels based on the “track” object is created. The parameter ''axisType=”arbitrary”'' makes the axis arbitrary meaning that the user can set arbitrary labels to be displayed along the axis and set an arbitrary orientation for the axis. The parameter ''labels=(1,200,3,”four”,5,6,70,8,9,10)'' defines the values to be displayed as the 10 labels along the axis. As you can see, these values may be strings as well as numbers. The ''labels'' parameter may also be set equal to zero if no labels are desired. The parameter ''axis=vector(1,1,0)'' sets (1,1,0) as the unit vector that defines the orientation of the axis.
 
@@ -51,15 +51,15 @@ In this example an axis with 10 labels based along the “track” object is cre
 
 The following screenshot displays the default position of the axis below the “track” object and then the altered axis position above the “track” object from the example above:
 
-![https://python-physutil.googlecode.com/svn/wiki/images/axis2.png](https://python-physutil.googlecode.com/svn/wiki/images/axis2.png)
+
+![Axis 2 Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/axis2.png)
 
 The following example shows how to change the length of the axis being created:
 
 ```
 axis = PhysAxis(track, 10, length=7.5)
 ```
-
-![https://python-physutil.googlecode.com/svn/wiki/images/axis-long.png](https://python-physutil.googlecode.com/svn/wiki/images/axis-long.png)
+![Long Axis Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/axis-long.png)
 
 In this example an axis with 10 labels oriented along the “track” object is created that is 10 units long. The ''length'' parameter may be used to define how long the axis created is. By default ''length'' is set to the length of the object along which the axis is oriented, in this case ''obj-size(track).x''.
 
@@ -69,7 +69,7 @@ The following example demonstrates how to change how labels are placed relative 
 axis = PhysAxis(track, 10, labelOrientation=”up”)
 ```
 
-![https://python-physutil.googlecode.com/svn/wiki/images/axis-label.png](https://python-physutil.googlecode.com/svn/wiki/images/axis-label.png)
+![Axis Label Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/axis-label.png)
 
 In this example an axis with 10 labels oriented along the “track” object is created with the labels oriented above the markers along the axis. The parameter ''labelOrientation=”up”'' places the labels above the markers. The options for labelOrientation are ''“down”'', ''“up”'', ''“left”'', or ''“right”'' which orient the labels accordingly. The default ''labelOrientation'' is ''“down”''.
 
