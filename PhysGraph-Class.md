@@ -29,7 +29,7 @@ In order to see your graph you will need to update PhysGraph in the while loop. 
 graphExample.plot(t, cart.pos.x)
 ```
 
-![https://python-physutil.googlecode.com/svn/wiki/images/graph.png](https://python-physutil.googlecode.com/svn/wiki/images/graph.png)
+![Graphing Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/graph.png)
 
 ## Creating Multiple Plots on Graph
 If you want to create multiple plots, first specify how many plots you want PhysGraph to create.  In this example we want it to print two plots:
