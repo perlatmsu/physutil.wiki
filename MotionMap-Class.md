@@ -24,7 +24,7 @@ Importing from physutil makes all the Physics utility tools including the Motion
 
 This example sets up a motion map set to track the “cart” object. The timing data is set up for when the cart is eventually put into motion. The variable ''tf'' represents the expected tFinal or the time when the motion is set to stop, and it is necessary in the motion map instantiation in order to space marker placement over time. The variable ''5'' designates the number of markers to be placed during the duration of the object’s motion. The variable ''markerScale'' designates the size of the markers to be placed (the default is ''markerScale=1''). If code were then added to this program that put the object in motion via a while loop and the program was run, the graphic display window display something similar to this at the end of the object’s motion:
 
-![MotionMap Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/motionmap_arrows.png)
+![MotionMap Window](https://raw.github.com/perlatmsu/python-physutil/master/screenshots/motionmap.png)
 
 This motion map image shows that the green “cart” object has moved from left to right and dropped 5 red arrow markers throughout the duration of the motion. Notice that by default the motion map used red arrow markers labeled in numerical order. This next example shows how to set up a more complex motion map and how to change these defaults:
 
