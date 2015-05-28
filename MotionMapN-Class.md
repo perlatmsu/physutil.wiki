@@ -1,6 +1,6 @@
 In this section we describe the MotionMapN class which assists students in constructing motion maps using either arrows (measuring a quantity) or “breadcrumbs” (with timestamps).
 
-Setting Up the Motion Map
+## Setting Up the Motion Map
 Here is an example of how to set up a simple motion map:
 
 ```
